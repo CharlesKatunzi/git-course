@@ -1,3 +1,3 @@
-# git course demonstration
+# git course demo
 
-# Git course 
+
